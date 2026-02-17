@@ -1,0 +1,52 @@
+{
+  "pace_bowlers": [
+    "JJ Bumrah", "T Thakur", "Mohammed Shami", "K Rabada", "M Siraj", "U Yadav",
+    "R Khan", "A Mithun", "R Hazlewood", "N Coulter-Nile", "P Cummins", "J Archer",
+    "T Curran", "S Broad", "B Stokes", "M Boult", "C Morris", "D Wiese", "M Marsh",
+    "A Nortje", "R Shepherd", "M Morkel", "L Ferguson", "B Cutting", "P Kumar",
+    "Ishant Sharma", "Ahmed", "Nagarkoti", "Garg", "Md Siraj"
+  ],
+  "spin_bowlers": [
+    "R Ashwin", "Y Chahal", "K Pandya", "P Negi", "S Yadav", "A Mishra", "J Malinga",
+    "A Zampa", "Rashid Khan", "A Agar", "R Bishnoi", "K Gowtham", "I Sodhi",
+    "S Lamichhane", "M Khan", "U Malik", "A Patel", "A Jayakumar", "B Laughlin"
+  ],
+  "off_spin_bowlers": [
+    "R Ashwin", "A Mishra", "A Jayakumar", "J Malinga", "B Laughlin", "A Virojas", "P Negi"
+  ],
+  "leg_spin_bowlers": [
+    "Y Chahal", "K Pandya", "A Zampa", "Rashid Khan", "R Bishnoi", "K Gowtham", "I Sodhi",
+    "S Lamichhane", "M Khan", "U Malik", "A Manohar", "A Ashish"
+  ],
+  "left_arm_bowlers": [
+    "S Yadav", "P Negi", "A Agar", "A Patel", "Y Singh", "JP Behrendorff", "M Boult", "B Cutting"
+  ],
+  "right_arm_bowlers": [
+    "JJ Bumrah", "R Ashwin", "Y Chahal", "K Pandya", "T Thakur", "Mohammed Shami", "K Rabada",
+    "M Siraj", "U Yadav", "R Khan", "A Mithun", "R Hazlewood", "N Coulter-Nile", "P Cummins",
+    "J Archer", "T Curran", "S Broad", "B Stokes", "A Zampa", "Rashid Khan", "R Bishnoi",
+    "K Gowtham", "I Sodhi", "S Lamichhane", "A Nortje", "R Shepherd", "M Morkel", "L Ferguson",
+    "D Wiese", "M Marsh", "C Morris"
+  ],
+  "right_arm_pace": [
+    "JJ Bumrah", "T Thakur", "Mohammed Shami", "K Rabada", "M Siraj", "U Yadav",
+    "R Khan", "A Mithun", "R Hazlewood", "N Coulter-Nile", "P Cummins", "J Archer",
+    "T Curran", "S Broad", "B Stokes", "A Nortje", "R Shepherd", "M Morkel", "L Ferguson",
+    "D Wiese", "M Marsh", "C Morris", "P Kumar", "Ishant Sharma"
+  ],
+  "left_arm_pace": [
+    "M Boult", "B Cutting", "JP Behrendorff"
+  ],
+  "right_arm_off_spin": [
+    "R Ashwin", "A Mishra", "A Jayakumar", "J Malinga", "B Laughlin"
+  ],
+  "left_arm_off_spin": [
+    "P Negi", "A Virojas"
+  ],
+  "right_arm_leg_spin": [
+    "Y Chahal", "K Pandya", "A Zampa", "Rashid Khan", "R Bishnoi", "K Gowtham", "I Sodhi"
+  ],
+  "left_arm_leg_spin": [
+    "S Lamichhane", "M Khan", "U Malik"
+  ]
+}
